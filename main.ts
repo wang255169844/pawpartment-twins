@@ -24,8 +24,10 @@ import { DOSSIER_MAX_BYTES, DOSSIER_MAX_IMAGES, DossierError, GAME_PATH_MAX_BYTE
 
 const ENTRY_TITLE = 'Pawpartment Twins';
 const ENTRY_LEVELS = ['Cozy Living Room', 'Rainy Café', 'Night Market'];
+const DIFFERENCES_PER_LEVEL = 8;
 void ENTRY_TITLE;
 void ENTRY_LEVELS;
+void DIFFERENCES_PER_LEVEL;
 const here = fileURLToPath(new URL('.', import.meta.url));
 const out = process.env.MAKEFUN_OUTPUT_DIR ?? '/output';
 
