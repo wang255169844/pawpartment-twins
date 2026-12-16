@@ -1,3 +1,6 @@
+// Pawpartment Twins entrypoint: hands in our spot-the-difference game (three cozy levels,
+// eight differences each) by copying game/ and screenshots/ to the output directory and
+// writing dossier.json for the judge. Adapted from the kit starter for this entry.
 // A working best-game-01 entry (Node 22, standard library only): the game is this directory's
 // game/ folder, plain static files a desktop browser loads offline (game/index.html and its ES
 // modules, no library and no network request), and the program hands it in. It copies game/ and
@@ -19,6 +22,10 @@ import { fileURLToPath } from 'node:url';
 import { buildDossier } from './vendor/makefun-game.ts';
 import { DOSSIER_MAX_BYTES, DOSSIER_MAX_IMAGES, DossierError, GAME_PATH_MAX_BYTES, INDEX_HTML_MAX_BYTES, type DossierCaps } from './vendor/makefun-game.ts';
 
+const ENTRY_TITLE = 'Pawpartment Twins';
+const ENTRY_LEVELS = ['Cozy Living Room', 'Rainy Café', 'Night Market'];
+void ENTRY_TITLE;
+void ENTRY_LEVELS;
 const here = fileURLToPath(new URL('.', import.meta.url));
 const out = process.env.MAKEFUN_OUTPUT_DIR ?? '/output';
 
